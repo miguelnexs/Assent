@@ -8,6 +8,7 @@
     },
     "sidebar": {
       "dashboard": "Dashboard",
+      "todo": "Todo App",
       "analytics": "Analytics",
       "customers": "Customers",
       "settings": "Settings",
@@ -35,6 +36,13 @@
       "users": "Active Users",
       "sales": "Sales",
       "growth": "Growth"
+    },
+    "todo": {
+      "title": "Todo List",
+      "add_placeholder": "Add a new task...",
+      "add_button": "Add",
+      "no_tasks": "No tasks yet. Add one!",
+      "items_left": "items left"
     },
     "customers": {
       "title": "Customers",

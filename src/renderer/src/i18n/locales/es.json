@@ -8,6 +8,7 @@
     },
     "sidebar": {
       "dashboard": "Dashboard",
+      "todo": "Lista de Tareas",
       "analytics": "Analíticas",
       "customers": "Clientes",
       "settings": "Configuración",
@@ -35,6 +36,13 @@
       "users": "Usuarios Activos",
       "sales": "Ventas",
       "growth": "Crecimiento"
+    },
+    "todo": {
+      "title": "Lista de Tareas",
+      "add_placeholder": "Añadir nueva tarea...",
+      "add_button": "Añadir",
+      "no_tasks": "No hay tareas. ¡Añade una!",
+      "items_left": "tareas pendientes"
     },
     "customers": {
       "title": "Clientes",
