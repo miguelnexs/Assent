@@ -15,7 +15,8 @@
       "language": "Idioma",
       "logout": "Cerrar Sesión",
       "user": "Usuario",
-      "admin": "Administrador"
+      "admin": "Administrador",
+      "todo": "Tareas"
     },
     "dashboard": {
       "clicks": "Clicks",

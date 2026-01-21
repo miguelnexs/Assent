@@ -15,7 +15,8 @@
       "language": "Language",
       "logout": "Log Out",
       "user": "User",
-      "admin": "Administrator"
+      "admin": "Administrator",
+      "todo": "Todo"
     },
     "dashboard": {
       "clicks": "Clicks",
