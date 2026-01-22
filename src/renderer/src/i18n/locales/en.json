@@ -15,7 +15,18 @@
       "language": "Language",
       "logout": "Log Out",
       "user": "User",
-      "admin": "Administrator"
+      "admin": "Administrator",
+      "tasks": "Tasks"
+    },
+    "tasks": {
+      "title": "Tasks",
+      "add_task": "Add Task",
+      "placeholder": "Enter a new task...",
+      "empty": "No tasks yet. Add one above!",
+      "delete": "Delete",
+      "completed": "Completed",
+      "active": "Active",
+      "all": "All"
     },
     "dashboard": {
       "clicks": "Clicks",
