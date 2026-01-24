@@ -4,7 +4,7 @@ import { Button } from './ui/button'
 import { ScrollArea } from './ui/scroll-area'
 import { useTheme } from './ThemeProvider'
 import { useTranslation } from 'react-i18next'
-import { LayoutDashboard, Users, Settings, BarChart3, HelpCircle, Sun, Moon, LogOut, Languages } from 'lucide-react'
+import { LayoutDashboard, Users, Settings, BarChart3, HelpCircle, Sun, Moon, LogOut, Languages, CheckSquare } from 'lucide-react'
 
 interface SidebarProps extends React.HTMLAttributes<HTMLDivElement> {}
 
@@ -17,6 +17,7 @@ export function Sidebar({ className }: SidebarProps): JSX.Element {
     { name: t('sidebar.dashboard'), href: '/', icon: LayoutDashboard },
     { name: t('sidebar.analytics'), href: '/analytics', icon: BarChart3 },
     { name: t('sidebar.customers'), href: '/customers', icon: Users },
+    { name: t('sidebar.todos'), href: '/todos', icon: CheckSquare },
     { name: t('sidebar.settings'), href: '/settings', icon: Settings },
   ]
 
