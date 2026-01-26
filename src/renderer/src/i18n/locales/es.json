@@ -11,6 +11,7 @@
       "analytics": "Analíticas",
       "customers": "Clientes",
       "settings": "Configuración",
+      "tasks": "Tareas",
       "theme": "Tema",
       "language": "Idioma",
       "logout": "Cerrar Sesión",
@@ -45,6 +46,13 @@
       "status": "Estado",
       "active": "Activo",
       "inactive": "Inactivo"
+    },
+    "tasks": {
+      "title": "Tareas",
+      "add_placeholder": "Añadir nueva tarea...",
+      "add_button": "Añadir",
+      "no_tasks": "No hay tareas. ¡Añade una!",
+      "delete": "Eliminar"
     },
     "settings": {
       "title": "Configuración",
