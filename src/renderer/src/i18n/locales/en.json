@@ -15,7 +15,14 @@
       "language": "Language",
       "logout": "Log Out",
       "user": "User",
-      "admin": "Administrator"
+      "admin": "Administrator",
+      "tasks": "Tasks"
+    },
+    "tasks": {
+      "title": "Tasks",
+      "add_placeholder": "Add a new task...",
+      "add_button": "Add",
+      "no_tasks": "No pending tasks. Add one!"
     },
     "dashboard": {
       "clicks": "Clicks",
