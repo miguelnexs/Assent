@@ -8,6 +8,7 @@
     },
     "sidebar": {
       "dashboard": "Dashboard",
+      "simple_app": "Simple App",
       "analytics": "Analytics",
       "customers": "Customers",
       "settings": "Settings",
@@ -54,6 +55,15 @@
       "appearance": "Appearance",
       "language_select": "Select Language",
       "theme_select": "Select Theme"
+    },
+    "simple_app": {
+      "title": "Task Manager",
+      "description": "A simple but fully functional task management application.",
+      "add": "Add",
+      "placeholder": "What needs to be done?",
+      "no_tasks": "No tasks yet. Add one above!",
+      "completed": "completed",
+      "clear_all": "Clear All"
     }
   }
 }
