@@ -15,7 +15,16 @@
       "language": "Language",
       "logout": "Log Out",
       "user": "User",
-      "admin": "Administrator"
+      "admin": "Administrator",
+      "tasks": "Tasks"
+    },
+    "tasks": {
+      "title": "Task Management",
+      "subtitle": "Manage your daily tasks",
+      "add_placeholder": "New task...",
+      "add_button": "Add",
+      "empty_list": "No pending tasks",
+      "delete": "Delete"
     },
     "dashboard": {
       "clicks": "Clicks",

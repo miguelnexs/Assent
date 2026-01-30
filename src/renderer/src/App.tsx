@@ -5,6 +5,7 @@ import { DashboardPage } from '@/pages/DashboardPage'
 import { AnalyticsPage } from '@/pages/AnalyticsPage'
 import { CustomersPage } from '@/pages/CustomersPage'
 import { SettingsPage } from '@/pages/SettingsPage'
+import { TasksPage } from '@/pages/TasksPage'
 import './i18n/config' // Import i18n configuration
 
 function App(): JSX.Element {
@@ -14,6 +15,7 @@ function App(): JSX.Element {
         <MainLayout>
           <Routes>
             <Route path="/" element={<DashboardPage />} />
+            <Route path="/tasks" element={<TasksPage />} />
             <Route path="/analytics" element={<AnalyticsPage />} />
             <Route path="/customers" element={<CustomersPage />} />
             <Route path="/settings" element={<SettingsPage />} />

@@ -15,7 +15,16 @@
       "language": "Idioma",
       "logout": "Cerrar Sesión",
       "user": "Usuario",
-      "admin": "Administrador"
+      "admin": "Administrador",
+      "tasks": "Tareas"
+    },
+    "tasks": {
+      "title": "Gestión de Tareas",
+      "subtitle": "Administra tus pendientes diarios",
+      "add_placeholder": "Nueva tarea...",
+      "add_button": "Añadir",
+      "empty_list": "No hay tareas pendientes",
+      "delete": "Eliminar"
     },
     "dashboard": {
       "clicks": "Clicks",
