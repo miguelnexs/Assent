@@ -11,6 +11,7 @@
       "analytics": "Analytics",
       "customers": "Customers",
       "settings": "Settings",
+      "tasks": "Tasks",
       "theme": "Theme",
       "language": "Language",
       "logout": "Log Out",
@@ -54,6 +55,12 @@
       "appearance": "Appearance",
       "language_select": "Select Language",
       "theme_select": "Select Theme"
+    },
+    "tasks": {
+      "title": "My Tasks",
+      "add": "Add",
+      "placeholder": "New task...",
+      "empty": "No pending tasks"
     }
   }
 }
