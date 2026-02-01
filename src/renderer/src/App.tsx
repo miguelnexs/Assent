@@ -3,6 +3,7 @@ import { ThemeProvider } from '@/components/ThemeProvider'
 import MainLayout from '@/layouts/MainLayout'
 import { DashboardPage } from '@/pages/DashboardPage'
 import { AnalyticsPage } from '@/pages/AnalyticsPage'
+import { TasksPage } from '@/pages/TasksPage'
 import { CustomersPage } from '@/pages/CustomersPage'
 import { SettingsPage } from '@/pages/SettingsPage'
 import './i18n/config' // Import i18n configuration
@@ -14,6 +15,7 @@ function App(): JSX.Element {
         <MainLayout>
           <Routes>
             <Route path="/" element={<DashboardPage />} />
+            <Route path="/tasks" element={<TasksPage />} />
             <Route path="/analytics" element={<AnalyticsPage />} />
             <Route path="/customers" element={<CustomersPage />} />
             <Route path="/settings" element={<SettingsPage />} />

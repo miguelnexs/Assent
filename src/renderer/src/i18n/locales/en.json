@@ -8,6 +8,7 @@
     },
     "sidebar": {
       "dashboard": "Dashboard",
+      "tasks": "Tasks",
       "analytics": "Analytics",
       "customers": "Customers",
       "settings": "Settings",
@@ -54,6 +55,14 @@
       "appearance": "Appearance",
       "language_select": "Select Language",
       "theme_select": "Select Theme"
+    },
+    "tasks": {
+      "title": "Tasks",
+      "add_task": "Add",
+      "placeholder": "New task...",
+      "no_tasks": "No pending tasks",
+      "completed": "Completed",
+      "pending": "Pending"
     }
   }
 }

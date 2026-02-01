@@ -8,6 +8,7 @@
     },
     "sidebar": {
       "dashboard": "Dashboard",
+      "tasks": "Tareas",
       "analytics": "Analíticas",
       "customers": "Clientes",
       "settings": "Configuración",
@@ -54,6 +55,14 @@
       "appearance": "Apariencia",
       "language_select": "Seleccionar Idioma",
       "theme_select": "Seleccionar Tema"
+    },
+    "tasks": {
+      "title": "Tareas",
+      "add_task": "Añadir",
+      "placeholder": "Nueva tarea...",
+      "no_tasks": "No hay tareas pendientes",
+      "completed": "Completadas",
+      "pending": "Pendientes"
     }
   }
 }
