@@ -10,6 +10,7 @@
       "dashboard": "Dashboard",
       "analytics": "Analíticas",
       "customers": "Clientes",
+      "tasks": "Tareas",
       "settings": "Configuración",
       "theme": "Tema",
       "language": "Idioma",
@@ -45,6 +46,13 @@
       "status": "Estado",
       "active": "Activo",
       "inactive": "Inactivo"
+    },
+    "tasks": {
+      "title": "Tareas",
+      "subtitle": "Gestiona tus tareas diarias",
+      "add": "Añadir Tarea",
+      "placeholder": "¿Qué hay que hacer?",
+      "empty": "No hay tareas. ¡Añade una para empezar!"
     },
     "settings": {
       "title": "Configuración",

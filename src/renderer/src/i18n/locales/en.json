@@ -10,6 +10,7 @@
       "dashboard": "Dashboard",
       "analytics": "Analytics",
       "customers": "Customers",
+      "tasks": "Tasks",
       "settings": "Settings",
       "theme": "Theme",
       "language": "Language",
@@ -45,6 +46,13 @@
       "status": "Status",
       "active": "Active",
       "inactive": "Inactive"
+    },
+    "tasks": {
+      "title": "Tasks",
+      "subtitle": "Manage your daily tasks",
+      "add": "Add Task",
+      "placeholder": "What needs to be done?",
+      "empty": "No tasks yet. Add one to get started!"
     },
     "settings": {
       "title": "Settings",
