@@ -10,6 +10,7 @@
       "dashboard": "Dashboard",
       "analytics": "Analíticas",
       "customers": "Clientes",
+      "tasks": "Tareas",
       "settings": "Configuración",
       "theme": "Tema",
       "language": "Idioma",
@@ -54,6 +55,13 @@
       "appearance": "Apariencia",
       "language_select": "Seleccionar Idioma",
       "theme_select": "Seleccionar Tema"
+    },
+    "tasks": {
+      "title": "Tareas",
+      "add_placeholder": "Añadir nueva tarea...",
+      "add_button": "Añadir",
+      "no_tasks": "No hay tareas. ¡Añade una!",
+      "items_left": "tareas pendientes"
     }
   }
 }
