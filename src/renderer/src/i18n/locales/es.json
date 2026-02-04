@@ -15,7 +15,8 @@
       "language": "Idioma",
       "logout": "Cerrar Sesión",
       "user": "Usuario",
-      "admin": "Administrador"
+      "admin": "Administrador",
+      "notes": "Notas"
     },
     "dashboard": {
       "clicks": "Clicks",
@@ -54,6 +55,13 @@
       "appearance": "Apariencia",
       "language_select": "Seleccionar Idioma",
       "theme_select": "Seleccionar Tema"
+    },
+    "notes": {
+      "title": "Notas",
+      "placeholder": "Escribe una nota...",
+      "add": "Agregar",
+      "delete": "Eliminar",
+      "empty": "No hay notas aún"
     }
   }
 }
