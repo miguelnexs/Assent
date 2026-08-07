@@ -15,7 +15,18 @@
       "language": "Idioma",
       "logout": "Cerrar Sesión",
       "user": "Usuario",
-      "admin": "Administrador"
+      "admin": "Administrador",
+      "tasks": "Tareas"
+    },
+    "tasks": {
+      "title": "Tareas",
+      "add_task": "Añadir Tarea",
+      "placeholder": "Escribe una nueva tarea...",
+      "empty": "No hay tareas aún. ¡Añade una arriba!",
+      "delete": "Eliminar",
+      "completed": "Completada",
+      "active": "Activa",
+      "all": "Todas"
     },
     "dashboard": {
       "clicks": "Clicks",

@@ -1,6 +1,5 @@
 import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
-import { Label } from '@/components/ui/button' // Using Button types just for placeholder, in real app use Label component
 import { Button } from '@/components/ui/button'
 
 export function SettingsPage(): JSX.Element {
