@@ -15,7 +15,14 @@
       "language": "Idioma",
       "logout": "Cerrar Sesión",
       "user": "Usuario",
-      "admin": "Administrador"
+      "admin": "Administrador",
+      "tasks": "Tareas"
+    },
+    "tasks": {
+      "title": "Tareas",
+      "add_placeholder": "Añadir una nueva tarea...",
+      "add_button": "Añadir",
+      "no_tasks": "No hay tareas pendientes. ¡Añade una!"
     },
     "dashboard": {
       "clicks": "Clicks",
