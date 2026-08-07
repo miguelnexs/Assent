@@ -10,6 +10,7 @@
       "dashboard": "Dashboard",
       "analytics": "Analytics",
       "customers": "Customers",
+      "todos": "Todos",
       "settings": "Settings",
       "theme": "Theme",
       "language": "Language",
@@ -54,6 +55,13 @@
       "appearance": "Appearance",
       "language_select": "Select Language",
       "theme_select": "Select Theme"
+    },
+    "todos": {
+      "title": "Todos",
+      "add_placeholder": "Add a new task...",
+      "add_button": "Add",
+      "no_tasks": "No tasks yet. Add one!",
+      "items_left": "items left"
     }
   }
 }
