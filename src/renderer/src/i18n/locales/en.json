@@ -15,7 +15,8 @@
       "language": "Language",
       "logout": "Log Out",
       "user": "User",
-      "admin": "Administrator"
+      "admin": "Administrator",
+      "notes": "Notes"
     },
     "dashboard": {
       "clicks": "Clicks",
@@ -54,6 +55,13 @@
       "appearance": "Appearance",
       "language_select": "Select Language",
       "theme_select": "Select Theme"
+    },
+    "notes": {
+      "title": "Notes",
+      "placeholder": "Write a note...",
+      "add": "Add",
+      "delete": "Delete",
+      "empty": "No notes yet"
     }
   }
 }
