@@ -8,6 +8,7 @@
     },
     "sidebar": {
       "dashboard": "Dashboard",
+      "simple_app": "App Sencilla",
       "analytics": "Analíticas",
       "customers": "Clientes",
       "settings": "Configuración",
@@ -54,6 +55,15 @@
       "appearance": "Apariencia",
       "language_select": "Seleccionar Idioma",
       "theme_select": "Seleccionar Tema"
+    },
+    "simple_app": {
+      "title": "Gestor de Tareas",
+      "description": "Una aplicación de gestión de tareas sencilla pero funcional.",
+      "add": "Añadir",
+      "placeholder": "¿Qué hay que hacer?",
+      "no_tasks": "No hay tareas aún. ¡Añade una arriba!",
+      "completed": "completadas",
+      "clear_all": "Borrar Todo"
     }
   }
 }
