@@ -15,7 +15,15 @@
       "language": "Idioma",
       "logout": "Cerrar Sesión",
       "user": "Usuario",
-      "admin": "Administrador"
+      "admin": "Administrador",
+      "todo": "Tareas"
+    },
+    "todo": {
+      "title": "Tareas",
+      "subtitle": "Gestiona tus tareas diarias eficientemente",
+      "add_placeholder": "Añadir una nueva tarea...",
+      "add_button": "Añadir",
+      "empty_list": "No hay tareas. ¡Añade una para empezar!"
     },
     "dashboard": {
       "clicks": "Clicks",

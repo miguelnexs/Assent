@@ -15,7 +15,15 @@
       "language": "Language",
       "logout": "Log Out",
       "user": "User",
-      "admin": "Administrator"
+      "admin": "Administrator",
+      "todo": "Tasks"
+    },
+    "todo": {
+      "title": "Tasks",
+      "subtitle": "Manage your daily tasks efficiently",
+      "add_placeholder": "Add a new task...",
+      "add_button": "Add",
+      "empty_list": "No tasks yet. Add one to get started!"
     },
     "dashboard": {
       "clicks": "Clicks",
