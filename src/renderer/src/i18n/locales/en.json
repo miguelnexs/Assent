@@ -11,6 +11,7 @@
       "analytics": "Analytics",
       "customers": "Customers",
       "settings": "Settings",
+      "tasks": "Tasks",
       "theme": "Theme",
       "language": "Language",
       "logout": "Log Out",
@@ -45,6 +46,13 @@
       "status": "Status",
       "active": "Active",
       "inactive": "Inactive"
+    },
+    "tasks": {
+      "title": "Tasks",
+      "add_placeholder": "Add a new task...",
+      "add_button": "Add",
+      "no_tasks": "No tasks yet. Add one!",
+      "delete": "Delete"
     },
     "settings": {
       "title": "Settings",
